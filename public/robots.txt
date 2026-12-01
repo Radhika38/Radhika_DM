@@ -8,6 +8,7 @@ Allow: /assets/
 Allow: /css/
 Allow: /js/
 Allow: /services/
+Allow: /blog/
 Disallow: /thank-you.html
 
 # Googlebot specific rules
@@ -17,6 +18,7 @@ Allow: /assets/
 Allow: /css/
 Allow: /js/
 Allow: /services/
+Allow: /blog/
 Disallow: /thank-you.html
 
 # Googlebot-Image crawler
@@ -32,6 +34,7 @@ Allow: /assets/
 Allow: /css/
 Allow: /js/
 Allow: /services/
+Allow: /blog/
 Disallow: /thank-you.html
 
 # XML Sitemap and Host declarations

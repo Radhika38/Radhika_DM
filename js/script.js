@@ -648,7 +648,7 @@ function initContactForm() {
     phone: (value) => {
       const trimmed = (value || '').trim();
       if (!trimmed) {
-        return 'Please enter your phone number.';
+        return null; // Phone number is optional
       }
       const digitsOnly = trimmed.replace(/\D/g, '');
       if (digitsOnly.length < 7) {
@@ -784,7 +784,7 @@ function initContactForm() {
     let hasError = false;
     let firstInvalidInput = null;
 
-    // Validate every required field and render inline errors
+    // Validate every field and render inline errors
     allInputs.forEach((input) => {
       input.dataset.touched = 'true';
       const isValid = validateInput(input);
@@ -826,7 +826,7 @@ function initContactForm() {
     };
 
     const originalBtnText = submitBtn.innerHTML;
-    submitBtn.innerHTML = '<span>SENDING INQUIRY...</span>';
+    submitBtn.innerHTML = '<span>SENDING ENQUIRY...</span>';
     submitBtn.disabled = true;
 
     try {
@@ -840,9 +840,28 @@ function initContactForm() {
         if (!response.ok) {
           throw new Error('Form submission failed. Please try again.');
         }
+      } else if (form.hasAttribute('data-netlify') && window.location.hostname.includes('netlify.app')) {
+        const encoded = new URLSearchParams({
+          'form-name': form.getAttribute('name') || 'contact',
+          fullName: nameVal,
+          email: emailVal,
+          phone: phoneVal,
+          service: serviceVal,
+          message: messageVal
+        }).toString();
+
+        const response = await fetch('/', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
+          body: encoded
+        });
+
+        if (!response.ok) {
+          throw new Error('Form submission failed. Please try again or email directly.');
+        }
       } else {
-        // Front-end demonstration / preview mode: simulated network delay
-        await new Promise((resolve) => setTimeout(resolve, 600));
+        // Local preview mode: simulated network delay
+        await new Promise((resolve) => setTimeout(resolve, 450));
       }
 
       // Track Meta Pixel Lead event if pixel is present

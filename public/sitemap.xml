@@ -144,12 +144,52 @@
     </image:image>
   </url>
 
-  <!-- 08. Thank You / Lead Confirmation -->
+  <!-- 08. Digital Marketing Blog Hub -->
   <url>
-    <loc>https://radhikadm.netlify.app/thank-you.html</loc>
-    <lastmod>2026-11-30</lastmod>
-    <changefreq>yearly</changefreq>
-    <priority>0.3</priority>
+    <loc>https://radhikadm.netlify.app/blog/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://radhikadm.netlify.app/assets/images/seo-basics-small-businesses-guide.jpg</image:loc>
+      <image:title>Digital Marketing Blog | SEO Tips &amp; Guides | Radhika Barot</image:title>
+    </image:image>
+  </url>
+
+  <!-- 09. Blog Article: SEO Basics for Small Businesses -->
+  <url>
+    <loc>https://radhikadm.netlify.app/blog/seo-basics-for-small-businesses.html</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+    <image:image>
+      <image:loc>https://radhikadm.netlify.app/assets/images/seo-basics-small-businesses-guide.jpg</image:loc>
+      <image:title>SEO Basics for Small Businesses: A Beginner's Guide</image:title>
+    </image:image>
+  </url>
+
+  <!-- 10. Blog Article: Google Business Profile Optimization Tips -->
+  <url>
+    <loc>https://radhikadm.netlify.app/blog/google-business-profile-optimization-tips.html</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+    <image:image>
+      <image:loc>https://radhikadm.netlify.app/assets/images/google-business-profile-local-seo-tips.jpg</image:loc>
+      <image:title>Google Business Profile Optimization Tips for Local SEO</image:title>
+    </image:image>
+  </url>
+
+  <!-- 11. Blog Article: Google Ads vs Meta Ads -->
+  <url>
+    <loc>https://radhikadm.netlify.app/blog/google-ads-vs-meta-ads.html</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+    <image:image>
+      <image:loc>https://radhikadm.netlify.app/assets/images/google-ads-vs-meta-ads-comparison.jpg</image:loc>
+      <image:title>Google Ads vs Meta Ads: Which Is Right for Your Business?</image:title>
+    </image:image>
   </url>
 
 </urlset>
