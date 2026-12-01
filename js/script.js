@@ -414,55 +414,75 @@ function initReelVideos() {
    PROJECT DETAIL MODAL & DATA
    ================================================== */
 const PROJECTS_DATA = {
+  'dm1': {
+    number: '01',
+    category: 'Digital Marketing · Personal Project',
+    title: 'Personal Website SEO Optimization',
+    techStack: ['SEO', 'Keyword Research', 'On-Page SEO', 'Website Optimization'],
+    description: 'A hands-on personal project focused on improving my digital marketing portfolio website through structured keyword research, SEO-friendly page copy, semantic heading hierarchy, descriptive metadata, and clean internal linking.',
+    outcome: 'Built a search-ready website structure with clear topic relevance, optimized meta tags, descriptive image alt text, and logical page hierarchy.',
+    image: 'assets/images/personal-website-seo-optimization.jpg',
+    role: 'Personal Project — SEO Strategy & On-Page Optimization'
+  },
+  'dm2': {
+    number: '02',
+    category: 'Digital Marketing · Personal Project',
+    title: 'Google Analytics & Tracking Setup',
+    techStack: ['GA4', 'Google Tag Manager', 'Website Tracking', 'Analytics'],
+    description: 'A practical personal analytics implementation configuring Google Analytics 4 and Google Tag Manager on my personal website to connect tracking tags, monitor page views, and observe visitor navigation flow.',
+    outcome: 'Established clean GA4 and GTM tracking architecture to measure site engagement and support informed website improvements.',
+    image: 'assets/images/google-analytics-tracking-setup.jpg',
+    role: 'Personal Project — GA4 & GTM Implementation'
+  },
   'p1': {
     number: '01',
     category: 'Web Development',
     title: 'E-Commerce Website',
-    techStack: ['HTML', 'CSS', 'Responsive Layouts', 'UI/UX'],
-    description: 'A responsive e-commerce interface focused on product presentation, intuitive navigation, and a clean shopping experience. Features modular product cards, price filters, category switching, and a structured checkout preview design.',
+    techStack: ['HTML5', 'CSS3', 'Responsive Design'],
+    description: 'A responsive online shopping website with structured product displays, intuitive category navigation, and a user-friendly shopping experience across desktop and mobile devices.',
     outcome: 'Created a structured front-end shopping experience with responsive layouts and clear product-focused navigation.',
     image: 'assets/images/project-ecommerce.jpg',
-    role: 'Front-End UI Design & Architecture'
+    role: 'Front-End UI Design & Responsive Architecture'
   },
   'p2': {
     number: '02',
-    category: 'Web Development',
+    category: 'Web Application',
     title: 'Airline Booking System',
-    techStack: ['PHP', 'MySQL', 'Web Architecture', 'HTML/CSS'],
-    description: 'A booking-oriented web project designed around airline flight schedules, passenger itineraries, and reservation-related workflows. Implements origin-destination search parameters, flight availability reviews, and ticket confirmation states.',
-    outcome: 'Built a functional project structure around booking interactions and user-facing reservation information.',
+    techStack: ['PHP', 'MySQL', 'Web Application'],
+    description: 'A flight reservation application built to manage flight schedules, passenger bookings, and relational database records through origin-destination search and confirmation workflows.',
+    outcome: 'Built a functional PHP and MySQL application structure around booking interactions and structured reservation records.',
     image: 'assets/images/project-airline.jpg',
-    role: 'Full-Stack Development & Workflow Design'
+    role: 'Full-Stack Development & Database Design'
   },
   'p3': {
     number: '03',
     category: 'Web Application',
     title: 'Gym Management System',
-    techStack: ['Laravel', 'PHP', 'MySQL', 'Blade', 'Role Management'],
-    description: 'A management-focused web application concept designed to organize gym-related operations and member data. Organizes membership tiers, check-in schedules, trainer bookings, and renewal alerts in a unified administrative dashboard.',
-    outcome: 'Created a structured application workflow using Laravel for practical fitness facility management functionality.',
+    techStack: ['Laravel', 'PHP', 'MySQL'],
+    description: 'A gym management application for handling member registrations, trainer assignments, class schedules, and billing records inside a unified administrative interface.',
+    outcome: 'Created a structured Laravel web application for organizing fitness facility operations and database records.',
     image: 'assets/images/project-gym.jpg',
-    role: 'Backend Engineering & CRUD Architecture'
+    role: 'Backend Development & CRUD Architecture'
   },
   'p4': {
     number: '04',
-    category: 'Automation / API',
-    title: 'Social Media Auto Posting',
-    techStack: ['Django', 'Python', 'APIs', 'Celery/Queue Logic'],
-    description: 'A Django-based social media project exploring automated content publishing and scheduling workflows. Incorporates API integration logic to organize queued posts, format media payloads, and trigger scheduled distribution across digital channels.',
-    outcome: 'Implemented an API-driven workflow for connecting social media publishing with scheduling and content management.',
+    category: 'Automation & API',
+    title: 'Social Media Auto Posting System',
+    techStack: ['Python', 'Django', 'REST APIs'],
+    description: 'A Django-based automation project designed to schedule and manage social media publishing through REST APIs, queued post workflows, and structured media formatting.',
+    outcome: 'Implemented an API-driven Python and Django workflow connecting scheduled content queues with social publishing endpoints.',
     image: 'assets/images/project-socialhub.jpg',
-    role: 'API Integration & Scheduling Pipeline'
+    role: 'API Integration & Scheduling Workflow'
   },
   'p5': {
     number: '05',
-    category: 'AI / Android',
-    title: 'Aicruit',
-    techStack: ['Kotlin', 'Firebase', 'AI / GenAI', 'Android SDK'],
-    description: 'An AI-focused job matching application concept designed to help users analyze resumes, identify relevant skills, and organize job opportunities. Combines resume parsing workflows, skill-gap analysis, and tailored career discovery.',
-    outcome: 'Created an AI-oriented workflow combining resume analysis, skill extraction, job tracking and interview preparation features.',
+    category: 'Mobile App Concept',
+    title: 'AiCruit AI Job Matching App',
+    techStack: ['Kotlin', 'Firebase', 'AI Matching'],
+    description: 'An AI-powered mobile app concept designed to analyze resumes, extract candidate skills, and match applicants with relevant job opportunities. Built as an academic and concept prototype rather than a commercial release.',
+    outcome: 'Designed a mobile app concept combining resume analysis workflows, skill extraction, and structured job-matching logic.',
     image: 'assets/images/project-aicruit.jpg',
-    role: 'Android App Concept & AI Logic Design'
+    role: 'Concept Project — Android Architecture & AI Matching Logic'
   }
 };
 
@@ -517,10 +537,10 @@ function initProjectModal() {
 
     if (modalImg) {
       modalImg.src = data.image;
-      modalImg.alt = `${data.title} Case Study Preview`;
-      modalImg.title = `${data.title} Case Study - Radhika Barot`;
+      modalImg.alt = `${data.title} Project Preview`;
+      modalImg.title = `${data.title} — Radhika Barot`;
     }
-    if (modalCategory) modalCategory.textContent = `${data.number} // ${data.category}`;
+    if (modalCategory) modalCategory.textContent = `${data.number} / ${data.category}`;
     if (modalTitle) modalTitle.textContent = data.title;
     if (modalDesc) modalDesc.textContent = data.description;
     if (modalOutcome) modalOutcome.textContent = data.outcome;
